@@ -133,10 +133,10 @@ jobs:
           - '4.4.1'
     steps:
       - name: Check out ci-libssl repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Restore cached LibreSSL source tarball
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: libressl-${{ matrix.version }}.tar.gz
           key: libressl-${{ matrix.version }}
@@ -617,10 +617,10 @@ jobs:
           - '4.1.1'
     steps:
       - name: Check out ci-libssl repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Restore cached OpenSSL source tarball
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: openssl-${{ matrix.version }}.tar.gz
           key: openssl-${{ matrix.version }}
